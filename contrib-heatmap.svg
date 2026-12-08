@@ -383,6 +383,8 @@
 <rect class="c" x="754" y="130" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:1.275s"><title>2026-12-05: 0</title></rect>
 <text x="768" y="40">Dec</text>
 <rect class="c" x="768" y="46" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:1.300s"><title>2026-12-06: 0</title></rect>
+<rect class="c" x="768" y="60" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:1.300s"><title>2026-12-07: 0</title></rect>
+<rect class="c" x="768" y="74" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:1.300s"><title>2026-12-08: 0</title></rect>
 <text x="642" y="177">less</text>
 <rect x="674" y="168" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="688" y="168" width="11" height="11" rx="2" fill="#4a3540"/>
